@@ -1003,3 +1003,35 @@ body.search-open{overflow:hidden}
   .marquee-track span{letter-spacing:1.4px;padding-inline:12px;}
   .marquee-track b{padding-inline:12px;}
 }
+
+
+/* Root-cause fix for the values marquee separator.
+   The old separator depended on a text glyph. Render a CSS shape instead,
+   so emoji/font fallback cannot produce a green square on mobile. */
+.marquee-track b.marquee-separator {
+    display: inline-block !important;
+    box-sizing: border-box !important;
+    width: 14px !important;
+    height: 14px !important;
+    min-width: 14px !important;
+    padding: 0 !important;
+    margin: 0 24px !important;
+    color: transparent !important;
+    background: #d6b77d !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    vertical-align: middle !important;
+    clip-path: polygon(50% 0%, 62% 36%, 100% 50%, 62% 64%, 50% 100%, 38% 64%, 0% 50%, 38% 36%) !important;
+}
+@media (max-width: 680px) {
+    .marquee-track b.marquee-separator {
+        width: 11px !important;
+        height: 11px !important;
+        min-width: 11px !important;
+        margin-inline: 14px !important;
+    }
+}
