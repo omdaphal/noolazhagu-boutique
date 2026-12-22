@@ -558,7 +558,7 @@ body.search-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
  .collection-eyebrow,.collection-title span,.collection-title em,.collection-description,.collection-thread,.collection-thread:after,#collections .cats>a,#collections .cats>a img,#collections .cats>a span{opacity:1!important;transform:none!important;filter:none!important;animation:none!important;transition:none!important}
 }
-}
+
 
 
 /* =========================================================
@@ -890,6 +890,7 @@ body.search-open{overflow:hidden}
   background: #39232D;
   border-color: #39232D;
 }
+
 @media (max-width: 680px) {
   .filters {
     flex-wrap: nowrap;
@@ -901,4 +902,26 @@ body.search-open{overflow:hidden}
   }
   .filters::-webkit-scrollbar { display: none; }
   .filters button { flex: 0 0 auto; }
+}
+
+/* FINAL OVERRIDE: category filter text colour (including generated buttons) */
+#categoryFilters button,
+#categoryFilters button:not(.active),
+.filters#categoryFilters button,
+.filters#categoryFilters button:not(.active) {
+  color: #C19A5B !important;
+  -webkit-text-fill-color: #C19A5B !important;
+}
+#categoryFilters button:hover,
+#categoryFilters button:focus-visible {
+  color: #8E693A !important;
+  -webkit-text-fill-color: #8E693A !important;
+}
+#categoryFilters button.active,
+#categoryFilters button.active:hover,
+#categoryFilters button.active:focus-visible {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  background-color: #39232D !important;
+  border-color: #39232D !important;
 }
