@@ -55,3 +55,7 @@ Before publishing, replace the og:image and twitter:image URLs with an image
 hosted on your own website if you prefer a fully branded preview image.
 After publishing, use the platform's link preview debugger/refresh tool if an
 old preview is cached.
+
+
+SOCIAL SHARING PREVIEW IMAGE
+The custom 1200 x 630 image is at assets/images/noolazhagu-social-preview.jpg and is referenced by the Open Graph and Twitter image tags. Before publishing, replace both image tag values with the full public HTTPS URL, for example https://your-domain.com/assets/images/noolazhagu-social-preview.jpg. Social platforms need a publicly accessible absolute URL; the relative path is intended for local demo/testing.
