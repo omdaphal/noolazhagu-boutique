@@ -1,0 +1,20 @@
+{
+  "name": "Noolazhagu Boutique",
+  "short_name": "Noolazhagu",
+  "start_url": "../../index.html",
+  "display": "standalone",
+  "background_color": "#f8f5f0",
+  "theme_color": "#173c36",
+  "icons": [
+    {
+      "src": "assets/images/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
