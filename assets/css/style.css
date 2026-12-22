@@ -952,3 +952,36 @@ body.search-open{overflow:hidden}
     padding-right: 26px;
   }
 }
+
+
+/* Definitive marquee separator: CSS-drawn antique-gold diamond star.
+   This avoids emoji/font rendering completely. */
+.marquee-track .marquee-separator {
+    display: inline-block !important;
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px !important;
+    margin: 0 27px !important;
+    padding: 0 !important;
+    vertical-align: middle !important;
+    background: #D6AE65 !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    clip-path: polygon(
+        50% 0%, 61% 36%, 100% 50%, 61% 64%,
+        50% 100%, 39% 64%, 0% 50%, 39% 36%
+    ) !important;
+    color: transparent !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+}
+@media (max-width: 680px) {
+    .marquee-track .marquee-separator {
+        width: 13px !important;
+        height: 13px !important;
+        min-width: 13px !important;
+        margin-inline: 16px !important;
+    }
+}
