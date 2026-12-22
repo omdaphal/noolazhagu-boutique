@@ -925,3 +925,30 @@ body.search-open{overflow:hidden}
   background-color: #39232D !important;
   border-color: #39232D !important;
 }
+
+
+/* Noolazhagu marquee separators: antique-gold CSS star, no coloured text glyph */
+.marquee .marquee-separator {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 22px;
+  padding: 0;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 1;
+  vertical-align: middle;
+  background: #d6b77d;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 94%, 50% 72%, 21% 94%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+/* Remove decorative green/gold marquee icons on mobile; keep announcement text clean */
+@media (max-width: 680px) {
+  .top-marquee-track b,
+  .marquee .marquee-separator {
+    display: none !important;
+  }
+  .top-marquee-track span {
+    padding-right: 26px;
+  }
+}
