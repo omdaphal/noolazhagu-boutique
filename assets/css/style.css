@@ -870,6 +870,7 @@ body.search-open{overflow:hidden}
  #collections .cats>a:hover:before,.products-sec .product-card:hover:before{animation:none!important;opacity:0!important}
 }
 
+
 /* Boutique category filter colours: replace default blue with antique gold */
 .filters button {
   color: #C19A5B;
@@ -954,34 +955,51 @@ body.search-open{overflow:hidden}
 }
 
 
-/* Definitive marquee separator: CSS-drawn antique-gold diamond star.
-   This avoids emoji/font rendering completely. */
-.marquee-track .marquee-separator {
-    display: inline-block !important;
-    width: 17px !important;
-    height: 17px !important;
-    min-width: 17px !important;
-    margin: 0 27px !important;
-    padding: 0 !important;
-    vertical-align: middle !important;
-    background: #D6AE65 !important;
-    background-image: none !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    clip-path: polygon(
-        50% 0%, 61% 36%, 100% 50%, 61% 64%,
-        50% 100%, 39% 64%, 0% 50%, 39% 36%
-    ) !important;
-    color: transparent !important;
-    font-size: 0 !important;
-    line-height: 0 !important;
+/* Mobile refinements: category filter rail and consistent marquee separators */
+.marquee-track b{
+  color:#d6b77d !important;
+  font-family:'DM Sans',sans-serif;
+  font-variant-emoji:text;
+  font-weight:500;
+  line-height:1;
 }
-@media (max-width: 680px) {
-    .marquee-track .marquee-separator {
-        width: 13px !important;
-        height: 13px !important;
-        min-width: 13px !important;
-        margin-inline: 16px !important;
-    }
+@media (max-width: 768px){
+  #categoryFilters.filters{
+    display:flex;
+    flex-wrap:nowrap;
+    align-items:center;
+    gap:8px;
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding:8px 2px 12px;
+    margin:0;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+    touch-action:pan-x;
+  }
+  #categoryFilters.filters::-webkit-scrollbar{display:none}
+  #categoryFilters.filters button{
+    flex:0 0 auto;
+    min-width:0;
+    width:auto;
+    max-width:none;
+    padding:10px 15px;
+    font-size:12px;
+    line-height:1.2;
+    white-space:nowrap;
+  }
+  .tools{min-width:0;max-width:100%;}
+  .products-sec,.products-sec .wrap{min-width:0;max-width:100%;}
+  .marquee{width:100%;max-width:100%;}
+  .marquee-track span{font-size:clamp(11px,3vw,13px);letter-spacing:1.8px;padding:14px 16px;}
+  .marquee-track b{padding:0 16px;font-size:1em;color:#d6b77d !important;}
+}
+@media (max-width: 380px){
+  #categoryFilters.filters button{padding:9px 12px;font-size:11px;}
+  .marquee-track span{letter-spacing:1.4px;padding-inline:12px;}
+  .marquee-track b{padding-inline:12px;}
 }
